@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocolo Zero</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<!-- MENU PRINCIPAL -->
+<main id="menu-inicial">
+  <div class="menu-status">
+    <span>● SYSTEM ONLINE</span>
+    <span>BUILD 01.0</span>
+  </div>
+
+  <section class="menu-conteudo">
+    <div class="menu-identidade">
+      <span class="menu-linha">SISTEMA DE INFILTRAÇÃO DIGITAL</span>
+      <h1>PROTOCOLO <strong>ZERO</strong></h1>
+      <p>OPERAÇÃO DE INFILTRAÇÃO DIGITAL</p>
+    </div>
+
+    <nav class="menu-botoes">
+      <button type="button" id="btn-jogar">▶ JOGAR</button>
+      <button type="button" id="btn-como-jogar">COMO JOGAR</button>
+      <button type="button" id="btn-creditos">CRÉDITOS</button>
+    </nav>
+  </section>
+
+  <footer class="menu-rodape">
+    <span>MAYA // AGENTE DE CAMPO</span>
+    <span>PRESS START</span>
+    <button type="button" id="btn-musica" aria-pressed="true">♫ MÚSICA: ON</button>
+  </footer>
+</main>
+
+<!-- DIÁLOGO DO MENU -->
+<dialog id="dialogo-menu">
+  <h2 id="menu-dialogo-titulo"></h2>
+  <p id="menu-dialogo-texto"></p>
+  <button type="button" id="menu-dialogo-fechar">VOLTAR</button>
+</dialog>
+
+<!-- JOGO -->
+<div id="quadro" hidden>
+  <header>
+    <b>PROTOCOLO ZERO</b><span id="setor"></span><span id="objetivo"></span>
+    <button type="button" id="btn-voltar-menu">MENU PRINCIPAL</button>
+    <button type="button" id="btn-manual">Manual de Campo (M)</button>
+    <span>Upload <progress id="upload" max="100" value="10"></progress> <span id="pct"></span></span>
+  </header>
+
+  <canvas id="tela" width="960" height="520"></canvas>
+  <div id="fala" aria-live="polite"></div>
+  <p class="ajuda">Andar: WASD ou setas · Interagir: E · Manual: M · Fechar: Esc</p>
+</div>
+
+<!-- DIÁLOGOS DO JOGO -->
+<dialog id="painel">
+  <h2 id="titulo"></h2>
+  <p id="texto"></p>
+  <ol id="guia"></ol>
+  <div id="ferramenta"></div>
+  <div id="form">
+    <input id="resposta" autocomplete="off" aria-label="Resposta">
+    <button type="button" id="enviar">Enviar</button>
+    <button type="button" id="dica">Dica</button>
+    <button type="button" id="fechar">Fechar</button>
+  </div>
+  <p id="retorno" aria-live="polite"></p>
+</dialog>
+
+<dialog id="manual">
+  <h2>Manual de Campo</h2>
+  <p id="m-regra"></p>
+  <h3>Pistas coletadas</h3>
+  <ul id="m-notas"></ul>
+  <h3>Chaves descobertas</h3>
+  <ul id="m-chaves"></ul>
+  <button type="button" id="m-licao">Rever a lição</button> <button type="button" id="m-fechar">Fechar</button>
+</dialog>
+
+<dialog id="licao">
+  <h2 id="l-titulo"></h2>
+  <div id="l-texto"></div>
+  <button type="button" id="l-ok">Entendi, vamos!</button>
+</dialog>
+
+<dialog id="transicao">
+  <h2 id="t-titulo"></h2>
+  <p class="estrelas" id="t-estrelas"></p>
+  <p id="t-texto"></p>
+  <ul id="t-aprendeu"></ul>
+  <button type="button" id="t-botao"></button>
+</dialog>
+
+<audio id="trilha-menu" src="tracks/sinal-fantasma.wav" loop preload="auto"></audio>
+<audio id="trilha-jogo" src="tracks/protocolo-em-movimento.wav" loop preload="auto"></audio>
+
+<script src="js/cifras.js"></script>
+<script src="js/fases.js"></script>
+<script src="js/arte.js"></script>
+<script src="js/ferramentas.js"></script>
+<script src="js/jogo.js"></script>
+<script src="js/menu.js"></script>
+
+</body>
+</html>
